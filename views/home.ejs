@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | WorkHours Co.</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <main class="page hero">
+    <h1>Welcome to WorkHours Co.</h1>
+    <p>
+      We're a small demo business whose website is only reachable during
+      working hours — Monday to Friday, 9:00 AM to 5:00 PM. Try loading
+      this page outside that window and you'll see a "closed" notice
+      instead, courtesy of a custom Express middleware.
+    </p>
+    <div class="cards">
+      <div class="card">
+        <h3>Reliable</h3>
+        <p>Consistent service, every business day.</p>
+      </div>
+      <div class="card">
+        <h3>Focused</h3>
+        <p>We work when you work, nothing more.</p>
+      </div>
+      <div class="card">
+        <h3>Simple</h3>
+        <p>No clutter, just what you need.</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
